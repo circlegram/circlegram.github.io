@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Circlegram</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAA1RJREFUWIXFVk1LG1EUPTOdTQoSkJBMIYuQBmyIaSUkkhili4Ck4KJEuizqIhB11XU3/QddtQgutHSpdSUUCsFF/QhtEEtJU2WaBMxiRoMgLrKZTrrovOebzEw+bNqezbw3975zz7v3fQH/GVw/zj5RbHXzqclyX5zU+a7X23oaj5scXmxuUh+fKLZSXq8tWb5eN4lo531bKOBHvU7tAmn8VFUD2frubs+zIEh5vVQEy8ty3RIEg11g03qn2QQAbNTrCHg8kBQFPlFsWaX1iyzjY6GAqXgcD0TRJIblnbl9G7NuNx46HAAAv6pSTn6Y53GSTuMkncaExwMAeKKnOaD37TBlUTIWAY+nK4dwoWlQJQlCIIARTQP0ARtMKq2yYDVr1r9jVFYAaRARALCvKCbHx6OjLQCmGveC70NDeHd2BjBloAKGed40YKItC2MuF7XlQiGD732LTEw7nQCA9N5eV3HChaZhslLBrt9v6cAGB4CVUgkA0Gw24XA40CwW4dBn9TqVAgB8uLzEtNMJSVG6r4GaLHPosWZxjwcHp6cAgK+HhwZbOBLBUj5PRXRCJRiEH2jVZJnjAeCbXvt2SG1r4WWxaBmc/bewvQ3gdxZ6AQ8Ak5VKV8e4nkqr4ASfmJqTddCTgJvi1eoqwpGIrV3KZAYrwNG2hQAgt7jYD4W1gAtNoz9G9PZG234vKApyoRDGk0n6bzmbxXI2S/vhSMQgMrC1ZRu4EgxeCyBQJQmA9UFEkAuFEI5ETKkn/V52AQD4y+VrAewuOLY4mAgKurBn0SgNOp5M0uBrMzOW4+5dXdlyGm5DwWY7AsBRo0G/uVCIilgplWjal/J56i9lMl0PIUC/C0jgY57HvqKY6n/UaGBufp72m4xtLhYzkb5ZX6dtMvtZt9tewCDBBpcUBc99PoOd39nh2Kxz59VqK5ZIUAeSNnIKjrlcNP0AENTfCuUeb8U1XcBCrWZp586rVcM9QMR8Pjgw9Eng98Ui9yga7Xh3lOt1Or4TYokEOJ8otjo5s9npBz0LAK5fMC5BQENV4dIfjg1V7fuZzfJ1Q02WOQN51Os1DCwyz+d+wXL1zdMuZBAi7PBHt+EgYCvgX2bhrwvoxNWxBIMQQRbgjbi6qR8E1y9weE0h/mXvIwAAAABJRU5ErkJggg==">
+  <link rel="stylesheet" href="circlegram-additions.css">
+  <script defer src="MGS-mn.js"></script>
+</head>
+<body class="landing">
+  <div id="top">
+    <img id="topLogo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAA1RJREFUWIXFVk1LG1EUPTOdTQoSkJBMIYuQBmyIaSUkkhili4Ck4KJEuizqIhB11XU3/QddtQgutHSpdSUUCsFF/QhtEEtJU2WaBMxiRoMgLrKZTrrovOebzEw+bNqezbw3975zz7v3fQH/GVw/zj5RbHXzqclyX5zU+a7X23oaj5scXmxuUh+fKLZSXq8tWb5eN4lo531bKOBHvU7tAmn8VFUD2frubs+zIEh5vVQEy8ty3RIEg11g03qn2QQAbNTrCHg8kBQFPlFsWaX1iyzjY6GAqXgcD0TRJIblnbl9G7NuNx46HAAAv6pSTn6Y53GSTuMkncaExwMAeKKnOaD37TBlUTIWAY+nK4dwoWlQJQlCIIARTQP0ARtMKq2yYDVr1r9jVFYAaRARALCvKCbHx6OjLQCmGveC70NDeHd2BjBloAKGed40YKItC2MuF7XlQiGD732LTEw7nQCA9N5eV3HChaZhslLBrt9v6cAGB4CVUgkA0Gw24XA40CwW4dBn9TqVAgB8uLzEtNMJSVG6r4GaLHPosWZxjwcHp6cAgK+HhwZbOBLBUj5PRXRCJRiEH2jVZJnjAeCbXvt2SG1r4WWxaBmc/bewvQ3gdxZ6AQ8Ak5VKV8e4nkqr4ASfmJqTddCTgJvi1eoqwpGIrV3KZAYrwNG2hQAgt7jYD4W1gAtNoz9G9PZG234vKApyoRDGk0n6bzmbxXI2S/vhSMQgMrC1ZRu4EgxeCyBQJQmA9UFEkAuFEI5ETKkn/V52AQD4y+VrAewuOLY4mAgKurBn0SgNOp5M0uBrMzOW4+5dXdlyGm5DwWY7AsBRo0G/uVCIilgplWjal/J56i9lMl0PIUC/C0jgY57HvqKY6n/UaGBufp72m4xtLhYzkb5ZX6dtMvtZt9tewCDBBpcUBc99PoOd39nh2Kxz59VqK5ZIUAeSNnIKjrlcNP0AENTfCuUeb8U1XcBCrWZp586rVcM9QMR8Pjgw9Eng98Ui9yga7Xh3lOt1Or4TYokEOJ8otjo5s9npBz0LAK5fMC5BQENV4dIfjg1V7fuZzfJ1Q02WOQN51Os1DCwyz+d+wXL1zdMuZBAi7PBHt+EgYCvgX2bhrwvoxNWxBIMQQRbgjbi6qR8E1y9weE0h/mXvIwAAAABJRU5ErkJggg==" alt="Circlegram logo" width="24" height="24">
+    <label class="tg"><input type="checkbox" id="legacy"> Low-memory mode</label>
+  </div>
+
+  <section id="hero">
+    <img id="logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAA1RJREFUWIXFVk1LG1EUPTOdTQoSkJBMIYuQBmyIaSUkkhili4Ck4KJEuizqIhB11XU3/QddtQgutHSpdSUUCsFF/QhtEEtJU2WaBMxiRoMgLrKZTrrovOebzEw+bNqezbw3975zz7v3fQH/GVw/zj5RbHXzqclyX5zU+a7X23oaj5scXmxuUh+fKLZSXq8tWb5eN4lo531bKOBHvU7tAmn8VFUD2frubs+zIEh5vVQEy8ty3RIEg11g03qn2QQAbNTrCHg8kBQFPlFsWaX1iyzjY6GAqXgcD0TRJIblnbl9G7NuNx46HAAAv6pSTn6Y53GSTuMkncaExwMAeKKnOaD37TBlUTIWAY+nK4dwoWlQJQlCIIARTQP0ARtMKq2yYDVr1r9jVFYAaRARALCvKCbHx6OjLQCmGveC70NDeHd2BjBloAKGed40YKItC2MuF7XlQiGD732LTEw7nQCA9N5eV3HChaZhslLBrt9v6cAGB4CVUgkA0Gw24XA40CwW4dBn9TqVAgB8uLzEtNMJSVG6r4GaLHPosWZxjwcHp6cAgK+HhwZbOBLBUj5PRXRCJRiEH2jVZJnjAeCbXvt2SG1r4WWxaBmc/bewvQ3gdxZ6AQ8Ak5VKV8e4nkqr4ASfmJqTddCTgJvi1eoqwpGIrV3KZAYrwNG2hQAgt7jYD4W1gAtNoz9G9PZG234vKApyoRDGk0n6bzmbxXI2S/vhSMQgMrC1ZRu4EgxeCyBQJQmA9UFEkAuFEI5ETKkn/V52AQD4y+VrAewuOLY4mAgKurBn0SgNOp5M0uBrMzOW4+5dXdlyGm5DwWY7AsBRo0G/uVCIilgplWjal/J56i9lMl0PIUC/C0jgY57HvqKY6n/UaGBufp72m4xtLhYzkb5ZX6dtMvtZt9tewCDBBpcUBc99PoOd39nh2Kxz59VqK5ZIUAeSNnIKjrlcNP0AENTfCuUeb8U1XcBCrWZp586rVcM9QMR8Pjgw9Eng98Ui9yga7Xh3lOt1Or4TYokEOJ8otjo5s9npBz0LAK5fMC5BQENV4dIfjg1V7fuZzfJ1Q02WOQN51Os1DCwyz+d+wXL1zdMuZBAi7PBHt+EgYCvgX2bhrwvoxNWxBIMQQRbgjbi6qR8E1y9weE0h/mXvIwAAAABJRU5ErkJggg==" alt="Circlegram logo" width="64" height="64">
+    <h1 id="hello">Hello from Circlegram</h1>
+  </section>
+
+  <main id="log" aria-live="polite"></main>
+
+  <footer id="dock">
+    <form id="f">
+      <input type="text" id="q" placeholder="Ask a question…" autocomplete="off" aria-label="Question" autofocus>
+      <button type="button" class="btn ghost" id="stop" hidden>Stop</button>
+      <button type="submit" class="btn" id="send">Ask</button>
+    </form>
+    <div id="msg" role="status" aria-live="polite"></div>
+  </footer>
+</body>
+</html>
